@@ -1,0 +1,12 @@
+.env
+.venv/
+.venv-local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/chroma/
+data/feedback/*.jsonl
+server.out.log
+server.err.log
+assignment_pdf_text.txt
+

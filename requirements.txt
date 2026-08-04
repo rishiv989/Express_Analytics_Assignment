@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-core
+chromadb
+sentence-transformers
+openai
+groq
+python-dotenv
+pydantic-settings
+beautifulsoup4
+requests
+pytest
+httpx
+python-multipart
